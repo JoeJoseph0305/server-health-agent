@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "server-health-agent"
+version = "0.1.0"
+description = "Zero-dependency server health checks (load, memory, disk, Docker, systemd) with Markdown/JSON reports for DevOps and AI-agent workflows."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "JoeJoseph0305" }]
+keywords = ["devops", "monitoring", "health-check", "ai-agent", "sre"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Monitoring",
+]
+dependencies = []
+
+[project.scripts]
+server-health-agent = "server_health_agent.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/JoeJoseph0305/server-health-agent"
+
+[tool.setuptools]
+packages = ["server_health_agent"]
